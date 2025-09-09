@@ -1,0 +1,39 @@
+/* GENERAL BODY STYLING */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+/* LINKS */
+a {
+    text-decoration: none;
+    color: #007bff;
+}
+
+a:hover {
+    color: #0056b3;
+}
+
+/* SECTIONS */
+section {
+    padding: 40px 20px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #212529;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* NAVBAR LINKS */
+nav a {
+    margin: 0 10px;
+    font-weight: bold;
+}
+
